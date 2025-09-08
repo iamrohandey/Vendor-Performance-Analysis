@@ -119,7 +119,7 @@ vendor-performance-analysis/
   - Bulk Purchase Savings
   - Performance Heatmaps
 
-![Vendor Performance Dashboard](Img/dashboard.png)
+![Vendor Performance Dashboard](https://raw.githubusercontent.com/iamrohandey/Vendor-Performance-Analysis/main/Img/dashboard.png)
 
 ---
 <h2><a class="anchor" id="how-to-run-this-project"></a>How to Run This Project</h2>
